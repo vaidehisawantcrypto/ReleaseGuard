@@ -94,3 +94,11 @@ Known limitations:
 | 7 Submission | README, screenshots, clean-clone check, public repo |
 
 The optional AI analyst comes only after Phase 5.
+## 8. Changes after Code0 review
+- Emails are lowercased; metric period is limited to before/after.
+- Input types are checked; metrics must be finite and non-negative (latency above 0).
+- A service's environment is locked once it has deployments.
+- Assessments store the thresholds used.
+- Deleting a deployment with no assessments also deletes its metrics.
+- Add Helmet, login rate limiting, restricted CORS, central error handling, .env.example.
+- Deferred: roles, refresh tokens, CI/CD keys, Docker, audit logs.
